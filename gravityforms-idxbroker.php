@@ -228,14 +228,6 @@ function gravityforms_to_idxbroker_leads($entry, $form) {
 	//'cookies' => array()
     ) );
 
-
-    // Display Response when in Debug Mode
-   if (WP_DEBUG === true) {
-        echo 'IDX Broker API Response:<pre>';
-        print_r( $response );
-        echo '</pre>';
-    }
-
 $from_name = $form['gfidxbroker']['email_from'];
 $from_email = $form['gfidxbroker']['email_from_address'];
 
